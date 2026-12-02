@@ -1,0 +1,133 @@
+/* Paleta de colores Blooming */
+:root {
+  --color-cream: #f8f6df;
+  --color-green-light: #d6e8b6;
+  --color-green-accent: #c6d999;
+  --color-pink-soft: #ffbdbf;
+  --color-pink-main: #ffc3cb;
+  --color-text: #2c3e50;
+  --color-white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-text);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.header {
+  background-color: var(--color-white);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid var(--color-pink-soft);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #d87093;
+}
+
+.nav a {
+  margin-left: 1rem;
+  text-decoration: none;
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.nav a.active {
+  color: #d87093;
+  border-bottom: 2px solid #d87093;
+}
+
+.form-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+.form-card {
+  background-color: var(--color-white);
+  padding: 2rem;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 500px;
+  border: 1px solid var(--color-green-accent);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.form-card h2 {
+  margin-bottom: 0.5rem;
+  color: #d87093;
+}
+
+.subtitle {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+.form-group {
+  margin-bottom: 1.2rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid var(--color-green-light);
+  border-radius: 6px;
+  background-color: #fafafa;
+  font-size: 0.95rem;
+}
+
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--color-pink-main);
+  background-color: #fff;
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: var(--color-pink-main);
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  color: var(--color-text);
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
+
+.btn-submit:hover {
+  background-color: var(--color-green-accent);
+}
+
+.footer {
+  text-align: center;
+  padding: 1.5rem;
+  background-color: var(--color-white);
+  border-top: 1px solid var(--color-green-light);
+}

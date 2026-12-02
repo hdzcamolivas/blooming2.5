@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blooming - Personalizar Arreglo</title>
+  <link rel="stylesheet" href="estilos-personalizar.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">Blooming 🌸</div>
+    <nav class="nav">
+      <a href="catalogo.html">Catálogo</a>
+      <a href="personalizar.html" class="active">Personalizar</a>
+    </nav>
+  </header>
+
+  <main class="form-container">
+    <div class="form-card">
+      <h2>Personaliza tu Arreglo Floral</h2>
+      <p class="subtitle">Elige las opciones según la base de datos de tu pedido.</p>
+
+      <form action="#" method="POST">
+        
+        <!-- Opciones de Color (Tabla colores) -->
+        <div class="form-group">
+          <label for="color">Color de Flor Principal</label>
+          <select id="color" name="color" required>
+            <option value="">-- Selecciona un color --</option>
+            <option value="1">Rosa Pastel</option>
+            <option value="2">Rojo Pasión</option>
+            <option value="3">Blanco Puro</option>
+            <option value="4">Amarillo Sol</option>
+          </select>
+        </div>
+
+        <!-- Tipo de Envoltorio (Tabla envoltorios) -->
+        <div class="form-group">
+          <label for="envoltorio">Tipo de Envoltorio</label>
+          <select id="envoltorio" name="envoltorio" required>
+            <option value="">-- Selecciona un envoltorio --</option>
+            <option value="1">Papel Kraft Ecológico</option>
+            <option value="2">Caja Cilíndrica Elegante</option>
+            <option value="3">Jarrón de Cristal</option>
+          </select>
+        </div>
+
+        <!-- Complemento (Tabla complementos) -->
+        <div class="form-group">
+          <label for="complemento">Agregar Complemento Especial</label>
+          <select id="complemento" name="complemento">
+            <option value="0">Sin complemento adicional</option>
+            <option value="1">Peluche Chico (+$150.00)</option>
+            <option value="2">Caja de Chocolates (+$120.00)</option>
+            <option value="3">Globo Decorativo (+$80.00)</option>
+          </select>
+        </div>
+
+        <!-- Mensaje de Tarjeta (Tabla personalizaciones) -->
+        <div class="form-group">
+          <label for="mensaje">Dedicatoria para la Tarjeta</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje personal aquí..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Guardar y Continuar</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Blooming. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
